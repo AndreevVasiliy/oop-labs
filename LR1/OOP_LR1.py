@@ -35,7 +35,7 @@ class Stack(Generic[T]):
 
 
 class Queue(Generic[T]):
-    """Очередь (FIFO). Внутри deque, чтобы dequeue был O(1)."""
+    """Очередь (FIFO)"""
 
     def __init__(self) -> None:
         self._items: deque[T] = deque()
